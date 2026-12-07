@@ -3539,13 +3539,14 @@
     "layout": "mockup",
     "headerPartId": null,
     "footerPartId": "footer-1",
-    "status": "published",
+    "status": "deleted",
     "createdAt": "2026-10-14T00:49:50.746Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-10-15T22:20:25.315Z",
-    "updatedBy": "sebastian",
+    "updatedAt": "2026-12-07T22:33:47.672Z",
+    "updatedBy": "gabriel",
     "featuredImage": "https://windscreenreplacers.com.au/uploads/how-long-does-a-windscreen-replacement-a-0c2f90a9.jpg",
-    "featuredImageAlt": "Windscreen replacement on a modern car with a newly fitted front windscreen"
+    "featuredImageAlt": "Windscreen replacement on a modern car with a newly fitted front windscreen",
+    "isHome": false
   },
   {
     "id": "pg-248",
