@@ -3573,13 +3573,15 @@
     "seoTitle": "What Does a New Car Door Window Cost in Sydney? | Windscreen Replacers",
     "seoDescription": "What you can expect to pay for a new car door window in Sydney, what drives the figure up or down, and what to check before you book the job.",
     "layout": "mockup",
-    "headerPartId": "header-1",
+    "headerPartId": null,
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-07T22:05:04.729Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T22:05:04.729Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-07T22:11:23.189Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "/uploads/what-does-a-new-car-door-window-cost-in--c2152a3c.jpg",
+    "featuredImageAlt": "Broken car door window showing shattered glass before car side window replacement. "
   },
   {
     "id": "pg-250",
