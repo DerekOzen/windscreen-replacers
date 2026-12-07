@@ -3612,10 +3612,12 @@
     "layout": "mockup",
     "headerPartId": "header-1",
     "footerPartId": "footer-1",
-    "status": "draft",
+    "status": "published",
     "createdAt": "2026-12-07T22:34:31.837Z",
     "createdBy": "gabriel",
-    "updatedAt": "2026-12-07T22:34:31.837Z",
-    "updatedBy": "gabriel"
+    "updatedAt": "2026-12-07T22:38:49.319Z",
+    "updatedBy": "gabriel",
+    "featuredImage": "",
+    "featuredImageAlt": ""
   }
 ]
