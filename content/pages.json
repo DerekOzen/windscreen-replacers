@@ -3601,5 +3601,21 @@
     "updatedBy": "gabriel",
     "featuredImage": "/uploads/what-does-a-new-rear-car-window-cost-in--2e6c146f.jpg",
     "featuredImageAlt": "Shattered rear car window requiring replacement in Sydney. "
+  },
+  {
+    "id": "pg-251",
+    "path": "/blogs",
+    "type": "post",
+    "title": "Windscreen Guides & Articles | Windscreen Replacers",
+    "seoTitle": "Windscreen Guides & Articles | Windscreen Replacers",
+    "seoDescription": "Plain-English guides on windscreen repair and replacement, NSW road rules, ADAS calibration, insurance and what auto glass actually costs in Sydney.",
+    "layout": "mockup",
+    "headerPartId": "header-1",
+    "footerPartId": "footer-1",
+    "status": "draft",
+    "createdAt": "2026-12-07T22:34:31.837Z",
+    "createdBy": "gabriel",
+    "updatedAt": "2026-12-07T22:34:31.837Z",
+    "updatedBy": "gabriel"
   }
 ]
